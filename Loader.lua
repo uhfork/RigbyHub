@@ -28,7 +28,6 @@ local function kick(msg)
     local pr = cg.RobloxPromptGui.promptOverlay.ErrorPrompt
     pr.TitleFrame.ErrorTitle.Text = "Rigby Hub"
     pr.MessageArea.ErrorFrame.ErrorMessage.Text = msg
-    end
 end
 
 if ws:FindFirstChild("LoadLobby")
